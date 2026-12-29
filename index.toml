@@ -1,0 +1,9 @@
+[[package]]
+name = "yaeball"
+version = "1.0.0"
+description = "A meme script to roast your friend Stena"
+file = "yaeball-1.0.0.nava"
+sha256 = "4760fe380f1c304d325ecd7f7057c021d0a2a8d116794d30312e8430600c6ef4"
+size = 592
+depends = []
+deb_depends = ["python3"]
